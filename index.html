@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebPage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+   <!-- <img src="wall.png"> -->
+    
+    
+    <div class="container">
+    <h1>Login Form</h1>
+    <input type="text" id="name" placeholder="Enter Your Name "><br><br> 
+
+    <input type="text" id="emails" placeholder="Enter Your Email"><br><br>
+    
+    <div class="password-box">
+
+    <input type="password" id="pass" placeholder="Enter Your password ">
+    <i class="fa-solid fa-eye" id="eye" onclick="togglePassword()"></i>
+    </div>
+    
+
+    <a href="#" class="forgot">Forgot Password?</a><br><br>
+
+    <button onclick="startLogin()">Login</button> 
+    <p class="or">Or Sign Up Using</p>
+    <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-google"></i>
+    </div>
+    <div class="signup">
+        <p>Have not account yet?</p>
+        <a href="#">SIGN UP</a>
+    </div>
+    <p id="result"></p>
+    
+    </div>
+
+
+    <script src="script.js"></script> 
+
+</body>
+</html>
